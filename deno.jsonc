@@ -1,0 +1,7 @@
+{
+  // Deno config in JSONC form (comments allowed).
+  "tasks": {
+    // production entry
+    "start": "deno run --allow-net --allow-env main.ts"
+  }
+}
